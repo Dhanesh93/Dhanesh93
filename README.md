@@ -32,6 +32,8 @@ I started my journey in a **Data Restoration Lab**, helping people recover lost 
 ## 🤝 Let's Connect!
 * gauridk3808@gmail.com
 * [Linkedin](https://www.linkedin.com/in/dhanesh-gauri-b57695176?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BGYLrRTSoQwqLseuTJ1OhPw%3D%3D)
+* [Tableau](https://public.tableau.com/app/profile/dhanesh.gauri)
+* [Kaggle](https://www.kaggle.com/dhaneshgauri)
 
 ---
 *"Data is just a story waiting for a narrator. Let's tell it together."*
